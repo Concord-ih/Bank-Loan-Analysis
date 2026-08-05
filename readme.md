@@ -139,10 +139,35 @@ The objective of this phase is to assess and improve the quality of the loan dat
 | 2 | Dataset dimension recorded | Documentation | Recorded shape | ✅ |
 | 3 | Data types inspected | Quality assessment | Completed | ✅ |
 | 4 | Missing values assessed | Data completeness | Identify missing values and calculated percentages | ✅ |
-| 5 | Missing values identified | May affect analysis | *emp_title* retained as missing; rows with with missing *annual income* accounts for 0.22% of the column total, therefore, will be replaced by the median. | ✅ |
+| 5 | Missing values identified | May affect analysis | *emp_title* retained as missing; rows with with missing *annual income* replaced by the median. | ✅ |
+| 6 | Duplicate records | Inflated business metrics | Removed duplicate rows | ✅ |
+| 7 | Text standardization | Data consistency | Identified categorical columns and inspected unique values before cleaning | ✅ |
+| 8 | Incorrect data type (*int_rate*). Some values contained leading % symbol | Prevents numerical analysis and calculations | Removed the % symbol and converted *int_rate* to numeric data type using *pd.to_numeric()* | ✅ |
+| 9 | *loan_amount* contained negative values caused by an erroneous leading minus (-) sign | Negative loan amounts are not valid and would distort financial metrics | Removed the leading minus sign to restore valid positive loan amounts | ✅ |
+| 10 | Data quality validation | Quality assurance | Verified missing values, duplicates, and data types | ✅ |
+| 11 | Clean dataset generated | Ready for analysis | Exported cleaned dataset | ✅ |
 
 ### MISSING VALUE ASSESSMENT
 The first data quality check focuses on identifying missing values within the dataset. Missing values can reduce the accuracy of the analyses, introduce bias, and affect business decisions. This assessment identifies the columns affected and the extent of missing data before deciding on the most appropriate treatment method.
 
 ### HANDLING MISSING VALUES
 The missing value assessment identified two affected columns. Missing values in *emp_title* were retained because the field is not required for the analysis defined in the Business Requirements Document. Missing values in *annual_income* represented only 0.22% of the dataset and were filled with the median value to preserve the integrity of analysis involving borrowers income.
+
+### DUPLICATE RECORD ASSESSMENT
+Duplicate values occur when the same observation appears more than once in the dataset. These duplicates can distort statistical analysis and business metrics by counting the same loan multiple times. This assessment identifies duplicate records and determines whether they should be removed.
+
+### STANDARDIZING TEXT VALUES
+Categorical variables often contain inconsistencies such as differences in capitalization, leading or trailing spaces, and spelling variations. These inconsistencies can result in incorrect grouping and misleading analysis. This step standardizes text values to ensure consistency across all categorical fields.
+
+### DATA TYPE VALIDATION
+Data type validation ensures that each column is stored using the appropriate data type. Correct data types are essential for accurate calculations, statistical analysis, filtering, sorting, and visualization. During this step, columns with incorrect data types will be identified and converted where necessary.
+
+### FINAL DATA TYPE VALIDATION
+After completing the data cleaning process, a final validation is performed to ensure that the dataset is complete, consistent, and suitable for analysis. This step verifies that missing values, duplicate records, and data type issues have been resolved successfully.
+
+### DATA CLEANING SUMMARY
+The data cleaning process successfully prepared the dataset for analysis by identifying and addressing key data quality issues. Missing values were assessed and treated appropriately, duplicate records were removed, categorical variables were standardized, and incorrect data types were corrected.
+
+Additionally, formatting issues affecting financial variableswere resolved. The *int_rate* column contained a leading percentage (%) symbol that prevented conversion to a numeric data type. The symbol was removed, and the column was successfully converted to a numeric format. The *loan_amount* column contained erroneous negative values caused by a leading minus (-) sign. These formatting errors were corrected to restore valid loan amounts.
+
+A final validation confirmed that the dataset is clean, consistent, and ready for exploratory data analysis and dashboard development.
