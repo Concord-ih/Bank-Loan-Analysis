@@ -129,6 +129,7 @@ The organization is a lending institution providing personal loans to individual
 
 
 # PROJECT EXECUTION
+# PHASE 1: DATA CLEANING
 ## Data Cleaning Objectives
 
 The objective of this phase is to assess and improve the quality of the loan dataset before analysis. This involves identifying and resolving missing values, duplicate records, inconsistent formatting, incorrect data types, invalid values, and other data quality issues that may affect the accuracy and reliability of business insights. The goal is to produce a clean, consistent, and analysis-ready dataset while documenting every transformation for transparency and reproducibility.
@@ -171,3 +172,49 @@ The data cleaning process successfully prepared the dataset for analysis by iden
 Additionally, formatting issues affecting financial variableswere resolved. The *int_rate* column contained a leading percentage (%) symbol that prevented conversion to a numeric data type. The symbol was removed, and the column was successfully converted to a numeric format. The *loan_amount* column contained erroneous negative values caused by a leading minus (-) sign. These formatting errors were corrected to restore valid loan amounts.
 
 A final validation confirmed that the dataset is clean, consistent, and ready for exploratory data analysis and dashboard development.
+
+# PHASE 2: EXPLORATORY DATA ANALYSIS
+
+| KPI | Value | Business Meaning |
+| ---- | ------- | ---------- |
+| Total Loan Applications | 38578 | Total number of loans processed |
+| Total Loan Amount Disbursed | $435,752,225.00 | Total capital disbursed to borrowers |
+| Total Payment Received | $473,078,290.00 | Total repayments received (principal + interest) |
+
+### DATASET FAMILIARIZATION
+The purpose of this section is to understand the characteristics of the cleaned dataset before conducting business analysis. This includes reviewing the dataset dimesions, data types, summary statistics, and the distribution of key variables. A solid understanding of the data provides context for interpreting the Key Performance Indicators (KPIs) and subequent analytical findings.
+
+### KEY PERFORMANCE INDICATORS (KPIs)
+Key Performance Indicators (KPIs) are quantitative measures used to evaluate the performance of the loan portfolio. The KPIs presented in this section provide management with a high-level overview of lending activities, repatment performance, borrower characteristics, and portfolio risk. These metrics form the foundation of the business dashbooard and guide strategic decision-making.
+
+### KPI 1: TOTAL LOAN APPLICATIONS
+### How Many Loan Applications Are Contained Within The Loan Portfolio
+
+This KPI measures the total number of loan applications processed by the institution. It provides management with an overview of the portfolio size and serves as the baseline for calculating other performance indicators such as the default rate and repayment rate.
+
+### KPI 2: TOTAL LOAN AMOUNT DISBURSED
+
+### What Is The Total Value Of Loans Disbursed To Borrowers?
+
+This KPI measures the total capital committed by the lending institution. It reflects the size of the loan portfolio and is a key indicator of lending activity.
+
+### KPI 3: TOTAL PAYMENT RECEIVED
+
+### What is the total amount repaid by borrowers?
+
+This KPI measures the total amount recovered from borrowers through loan repayments. It provides insight into the institution's cash inflow and overall repayment performance.
+
+## Executive KPI Summary
+
+The following Key Performance Indicators (KPIs) provide a high-level overview of the institution's lending activities, portfolio performance, borrower characteristics, and credit risk. These metrics are designed for executive reporting and will serve as the foundation for the dashboard.
+
+| KPI                     |           Value | Business Interpretation                   |
+| ----------------------- | --------------: | ----------------------------------------- |
+| Total Loan Applications |          38,578 | Size of the loan portfolio                |
+| Total Loan Amount       | $435,752,225.00 | Total capital disbursed                   |
+| Total Payment Received  | $473,078,290.00 | Total repayments received from borrowers  |
+| Average Interest Rate   |      *13.20%* | Average lending rate across all loans     |
+| Average Annual Income   |      *$69,632.92* | Average borrower income                   |
+| Average DTI             |      *0.13* | Average debt-to-income ratio of borrowers |
+| Default Rate            |      *13.86%* | Percentage of loans that defaulted        |
+| Fully Paid Rate         |      *83.29%* | Percentage of loans fully repaid          |
