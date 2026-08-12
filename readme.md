@@ -218,3 +218,67 @@ The following Key Performance Indicators (KPIs) provide a high-level overview of
 | Average DTI             |      *0.13* | Average debt-to-income ratio of borrowers |
 | Default Rate            |      *13.86%* | Percentage of loans that defaulted        |
 | Fully Paid Rate         |      *83.29%* | Percentage of loans fully repaid          |
+
+
+# PHASE 3 – BUSINESS-DRIVEN EXPLORATORY DATA ANALYSIS (EDA)
+
+### LOAN STATUS ANALYSIS
+
+### How is the loan portfolio distributed across different loan statuses?
+
+This analysis examines the distribution of the loans by their repayment status. Understanding the proportion of Fully Paid, Charged Off, and Current loans helps management evaluate protfolio performance, repayment behavior, and credit risk.
+Loan status is one of the most important indicators of protfolio health and serves as the foundation for assessing default risk.
+
+### LOAN GRADE ANALYSIS
+
+### How does loan performance vary across different loan grades?
+
+This analysis evaluates the distribution of loans across credit grades and examines the relationship between loan grade and repayment performance. The objective is to identify grades with relatively higher concentrations of Charged Off loans and therefore potentially greater credit risk.
+
+### LOAN PURPOSE ANALYSIS
+
+### How are loans distributed across different loan purposes, and which purposes present the highest default risk?
+
+This analysis examines the distribution of loan applications by purpose and evaluates repayment performance across each category. The findings will help management understand borrower demand, identify high-risk loan purposes, and support improvements to lending policies.
+
+### HOME OWNERSHIP ANALYSIS
+
+### How does loan performance vary across different home ownership categories?
+
+This analysis examines the distribution of borrowers by home ownership status and evaluates the associated default rates. The findings will help management determine whether home ownership influences loan repayment behaviour and credit risk.
+
+### EMPLOYMENT LENGTH ANALYSIS
+
+### Does a borrower's employment length influence loan repayment performance?
+
+This analysis examines the relationship between employment length and loan default rates. It helps determine whether borrowers with longer employment histories demonstrate stronger repayment performance and lower credit risk.
+
+### VERIFICATION STATUS ANALYSIS
+
+### Does borrower income verification influence loan repayment performance?
+
+This analysis evaluates the relationship between income verification status and loan default rates. The objective is to determine whether verifying borrower information contributes to lower credit risk and improved repayment performance.
+
+### LOAN DISTRIBUTION BY STATE
+
+### Which states account for the highest lending activity?
+
+This analysis examines the geographic distribution of loan application across states. The findings will help management identify key lending markets, monitor regional loan concentration, and support location-based lending strategies.
+
+### MONTHLY LOAN TREND ANALYSIS
+
+### How has the lending activity changed over time?
+
+This analysis examines monthly trends in loan applications and loan amounts disbursed. The objective is to identify seasonal patterns, monitor business growth, and support forecasting and resource planning.
+
+### ANNUAL INCOME ANALYSIS
+
+### Does borrower annual income influence loan repayment performance?
+
+This analysis evaluates the relationship between borrower's annual income and loan default rates. The objective is to determine whether income level is associated with credit risk and to identify income segments that may require different lending strategies.
+
+### DEBT-TO-INCOME ANALYSIS
+
+### Does a borrower's debt-to-income ratio influence loan repayment performance?
+
+This analysis evaluates the relationship between borrower's debt-to-income (DTI) ratios and loan default rates. The objective is to determine whether higher debt burdens are associated with increased credit risk.
