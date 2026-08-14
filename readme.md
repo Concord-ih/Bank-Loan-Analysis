@@ -282,3 +282,63 @@ This analysis evaluates the relationship between borrower's annual income and lo
 ### Does a borrower's debt-to-income ratio influence loan repayment performance?
 
 This analysis evaluates the relationship between borrower's debt-to-income (DTI) ratios and loan default rates. The objective is to determine whether higher debt burdens are associated with increased credit risk.
+
+# PHASE 4 - BUSINESS RECOMMENDATION
+
+Based on the analysis conducted on the bank loan portfolio, the following recommendations are proposed to improve lending performance, reduce credit risk, and support sustainable business growth.
+
+#### Business Recommendations
+
+1. Strengthen Credit Assessment for High-Risk Loan Grades
+
+Loan grades E, F, and G recorded the highest default rates. Management should apply stricter credit evaluation, request additional documentation, or adjust pricing for these borrowers.
+
+2. Improve Monitoring of High-Risk Loan Purposes
+
+Loans issued for Small Business and Renewable Energy purposes exhibited higher default rates. These loan categories should receive closer monitoring and enhanced underwriting procedures.
+
+3. Prioritize Debt-to-Income (DTI) in Credit Decisions
+
+Borrowers with higher DTI ratios consistently recorded higher default rates. The institution should continue using DTI as a key credit risk indicator and establish appropriate lending thresholds.
+
+4. Incorporate Income-Based Risk Assessment
+
+The analysis shows that default rates decrease as borrower income increases. Annual income should remain an important component of the credit scoring process.
+
+5. Closely Monitor High-Volume Lending Markets
+
+California, New York, Florida, and Texas account for a significant proportion of loan applications. These markets should receive continuous portfolio monitoring to manage geographic concentration risk.
+
+6. Prepare for Continued Business Growth
+
+Monthly loan applications and total loan disbursements increased steadily throughout the year. Management should ensure sufficient funding, staffing, and operational capacity to support future growth.
+
+7. Evaluate the Effectiveness of Income Verification
+
+Verified borrowers recorded higher default rates than non-verified borrowers. Management should review the current verification process and evaluate whether additional risk indicators should complement income verification.
+
+8. Adopt a Multi-Factor Credit Risk Model
+
+No single borrower characteristic fully explains loan default. Lending decisions should combine multiple variables, including loan grade, DTI, annual income, loan purpose, and home ownership, to improve risk prediction
+
+
+# PHASE 5 - EXECUTIVE SUMMARY
+
+## Project Overview
+
+This project analyzed a bank loan portfolio containing **38,578 loan records** to evaluate lending performance, identify key drivers of loan default, and generate actionable business insights. The analysis focused on borrower characteristics, loan performance, portfolio growth, and credit risk using Python for data cleaning, exploratory data analysis (EDA), and business intelligence.
+
+## Key Findings
+
+- The bank processed **38,578** loan applications with a total loan amount of **$435.75 million**, while receiving **$473.08 million** in repayments.
+- Approximately **83.29%** of loans were fully repaid, **13.86%** were charged off, and **2.85%** remained current.
+- Default rates increased significantly from **Grade A** to **Grade G**, confirming loan grade as a strong indicator of credit risk.
+- **Small Business** loans recorded the highest default rate among major loan purposes, while **Wedding** and **Major Purchase** loans showed the lowest risk.
+- Borrowers with **Mortgage** home ownership demonstrated slightly better repayment performance than renters.
+- **Annual income** showed a strong inverse relationship with default risk, whereas **Debt-to-Income (DTI)** ratio showed a direct relationship with default risk.
+- Loan applications and total loan disbursements increased steadily throughout the year, indicating consistent business growth.
+- Lending activity was concentrated in **California, New York, Florida, and Texas**, highlighting the importance of monitoring geographic concentration risk.
+
+## Conclusion
+
+The analysis indicates that loan default is influenced by multiple borrower and loan characteristics rather than a single factor. Variables such as **loan grade, annual income, debt-to-income ratio, and loan purpose** play significant roles in repayment performance. By incorporating these factors into lending decisions and strengthening risk management practices, the institution can reduce credit losses while supporting sustainable portfolio growth.
